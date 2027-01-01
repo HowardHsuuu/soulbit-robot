@@ -1,20 +1,28 @@
 # Soulbit
 
-**One soul that stays with you. One extra bit for yours.**
+Soulbit is a physical AI companion I'm building that lives in different embodiments. When you're out, it's a small face on your wrist that answers
+your questions and keeps track of things for you. Back at your desk, you put the watch on a dock, turning it into a robot, and it becomes the
+robot's face. Now your companion can look around and interact with you.
 
-Soulbit is an AI companion I'm building that lives in an Apple Watch and moves between bodies. When you're out, it's a small face on your wrist
-that answers your questions and keeps track of things for you. Back at your desk, you put the watch on a robot, strap and all, and it becomes the
-robot's face. Now your companion can look around, nod and come closer. When you head out again, you take the watch, and it comes along.
+The idea is to let your personal assistant have one consistent and continuous "soul" that naturally stays with you wherever you are, through
+different embodiments. It'll be like having an "extra bit" for your own soul, helping you "store" and remember the things that matter in your
+everyday life.
 
 https://github.com/user-attachments/assets/f70549a1-76da-4911-a10c-6e4860bcfebb
 
-*96 seconds, with sound. [Watch it in 4K on YouTube](https://youtu.be/jbYyqTZRnK0).*
+[Watch it in 4K on YouTube](https://youtu.be/jbYyqTZRnK0)
 
-There are five bodies to choose from, and the companion is the same in all of them:
+The project is:
 
-![Four of the bodies, each with the watch as its face: Dock, Rover, Biped and Quadruped](media/bodies.jpg)
+- **A cute companion.** A personal AI that feels close, helps you through the day, and keeps its identity and memory in every body.
+- **A tool to study companionship.** How can life with an assistant feel natural, seamless and trustworthy, not just for a session but over the
+  long run?
+- **A set of docks to compare.** What enables people to grow attached to a robotic companion or pet? Its expressions, its degrees of freedom, the
+  things it can do, its form, or all of them combined?
 
-| Body | What it does |
+So far, I've planned five types of embodiment:
+
+| Embodiment | What it does |
 |---|---|
 | **Dock** | Stays in place, turns and nods its head |
 | **Rover** | Drives around the desk |
@@ -22,36 +30,10 @@ There are five bodies to choose from, and the companion is the same in all of th
 | **Quadruped** | Walks on four legs |
 | **Arm** | Fetches small tools for you |
 
-## What it means
+The main scope is designing these docks and making them work with a smartwatch you can already buy, Apple Watch for now. I'll build the watch app.
+The AI behind the companion comes from existing providers.
 
-At the end of the day you take your watch off, and the assistant that was with you all day is gone too. Soulbit starts from a question: what if
-it stayed?
+Soulbit is also my first project on the journey from a maker hobbyist to something more like an expert in hardware-adjacent skills. Along the way
+I want to get more experienced in 3D modeling, circuit design, experimental robotics and so on.
 
-The name has two halves:
-
-- **Soul.** It's the same companion in every body, on your wrist or on your desk. It's a helper, but also a bit like a pet: a small soul of its
-  own that keeps you company.
-- **Bit.** What you live through and remember shapes who you are. Soulbit adds one more bit to your own soul, one that helps you hold on to the
-  things that matter.
-
-## What it means to me
-
-Soulbit is also my record of learning to make hardware. I want to learn 3D modeling, circuit boards, soldering, firmware and how to get a robot to
-walk, and I'd rather learn them by making something I want on my own desk.
-
-So this repository grows step by step. I make one body at a time, and each part goes up here once I understand it, have built it, and have written
-down what went wrong. It's all open, so you can follow along, build your own, or learn from my mistakes.
-
-| | Body | What I'm learning with it | State |
-|---|---|---|---|
-| 1 | Dock | 3D modeling, printing, servos, the watch app | Up next |
-| 2 | Rover | My first circuit board, soldering, motors, sensors | Draft |
-| 3 | Biped | Batteries, simulation, moving a trained walk to a real robot | Draft |
-| 4 | Quadruped | Moving twelve servos together | Draft |
-| 5 | Arm | An arm, a camera, picking things up | Draft |
-
-All five are drafted on the computer, and none of them has been built yet. The voice and the AI come later.
-
-## License
-
-For personal, non-commercial use. The full license comes with the first design files.
+Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
